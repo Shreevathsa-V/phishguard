@@ -25,3 +25,4 @@ frontend/dist/
 frontend/.env
 frontend/.vite/
 frontend/*.local
+frontend/package-lock.json
