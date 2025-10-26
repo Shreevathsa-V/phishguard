@@ -12,8 +12,6 @@ __pycache__/
 # ---- Backend ----
 backend/.venv/
 backend/__pycache__/
-backend/saved/model.keras
-backend/saved/tokenizer.json
 backend/saved/model_savedmodel/
 backend/data/
 backend/logs/
