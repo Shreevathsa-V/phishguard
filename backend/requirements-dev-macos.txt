@@ -1,0 +1,40 @@
+fastapi[all]==0.119.0
+uvicorn[standard]==0.30.6
+
+# macOS-specific TF builds (only for local dev on mac)
+tensorflow-macos==2.15.0
+tensorflow-metal==1.1.0
+keras==2.15.0
+ml-dtypes==0.2.0
+tensorboard==2.15.2
+protobuf==4.25.3
+numpy==1.26.4
+
+# ML utilities
+scikit-learn==1.7.2
+scipy==1.15.3
+pandas==2.3.3
+
+# DB + ORM
+motor==3.7.1
+beanie==2.0.0
+pymongo==4.15.3
+
+# Auth / misc
+python-dotenv==1.1.1
+passlib[bcrypt]==1.7.4
+python-jose==3.3.0
+python-multipart==0.0.20
+email-validator==2.3.0
+
+# Google
+google-auth==2.41.1
+google-auth-oauthlib==1.2.2
+google-api-python-client==2.184.0
+google-auth-httplib2==0.2.0
+
+requests==2.32.3
+httpx==0.28.1
+rich==14.2.0
+python-dateutil==2.9.0.post0
+dnspython==2.8.0

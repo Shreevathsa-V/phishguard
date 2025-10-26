@@ -1,0 +1,40 @@
+# ---------------------------
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# ---------------------------
+# Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+
+# ---------------------------
+# Environment and Secrets
+.env
+*.env
+secrets.json
+
+# ---------------------------
+# Local / Large Data
+saved/
+data/
+logs/
+train_history.json
+train_improved_meta.json
+
+# ---------------------------
+# Jupyter / IDE / OS
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+
+# ---------------------------
+# Build / Distribution
+dist/
+build/
+*.egg-info/

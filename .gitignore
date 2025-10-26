@@ -1,0 +1,29 @@
+# ---- Global ignore ----
+.DS_Store
+*.log
+__pycache__/
+.vscode/
+.idea/
+.env
+.env.local
+*.pyc
+*.pyo
+
+# ---- Backend ----
+backend/.venv/
+backend/__pycache__/
+backend/saved/model.keras
+backend/saved/tokenizer.json
+backend/saved/model_savedmodel/
+backend/data/
+backend/logs/
+backend/*.log
+backend/train_history.json
+backend/train_improved_meta.json
+
+# ---- Frontend ----
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.vite/
+frontend/*.local
