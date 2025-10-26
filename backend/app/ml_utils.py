@@ -1,6 +1,4 @@
 # backend/app/ml_utils.py
-import os, requests
-from pathlib import Path
 import json
 from typing import Union, Sequence
 import numpy as np
@@ -9,24 +7,6 @@ from tensorflow.keras.preprocessing.text import tokenizer_from_json
 from tensorflow.keras.models import load_model as keras_load_model
 from app.preprocess import clean_text
 
-MODEL_PATH = Path("saved/model.keras")
-TOKENIZER_PATH = Path("saved/tokenizer.json")
-
-def ensure_model_files():
-    MODEL_URL = os.getenv("MODEL_URL")
-    TOKENIZER_URL = os.getenv("TOKENIZER_URL")
-    MODEL_PATH.parent.mkdir(exist_ok=True)
-    if not MODEL_PATH.exists() and MODEL_URL:
-        print("📥 Downloading model from Google Drive...")
-        r = requests.get(MODEL_URL)
-        with open(MODEL_PATH, "wb") as f:
-            f.write(r.content)
-    if not TOKENIZER_PATH.exists() and TOKENIZER_URL:
-        print("📥 Downloading tokenizer...")
-        r = requests.get(TOKENIZER_URL)
-        with open(TOKENIZER_PATH, "wb") as f:
-            f.write(r.content)
-            
 def load_model(path: str):
     return keras_load_model(path)
 
