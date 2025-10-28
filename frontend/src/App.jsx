@@ -131,6 +131,22 @@ export default function App() {
       <main className="max-w-5xl mx-auto p-4">
         <Outlet context={{ user, setUser }} />
       </main>
+
+      <footer className="bg-white border-t border-gray-200 text-center py-6 mt-auto">
+        <p className="text-sm text-gray-500">
+          © {new Date().getFullYear()} PhishGuard Pro. All rights reserved.
+        </p>
+        <p className="text-sm mt-2">
+          <a
+            href="/privacy.html"
+            className="text-blue-600 hover:underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Privacy Policy
+          </a>
+        </p>
+      </footer>
     </div>
   );
 }
